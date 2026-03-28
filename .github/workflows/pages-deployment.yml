@@ -16,7 +16,7 @@ jobs:
     - name: Copy src folder to upload directory
       run: |
         mkdir dist
-        cp --recursive src/ dist/
+        cp --recursive src/* dist/
     - name: Upload artifact
       uses: actions/upload-pages-artifact@v3
       with:
