@@ -14,9 +14,9 @@ move, then prompt the user to figure out the move that results in a checkmate.
 
 ## TODO
 
-[ ] Add a timer? Would need to be optional to not stress out players.
-[ ] Maybe show all moves up until the end; does that help?
-[ ] Theme; it's pretty boring looking now.
-[ ] Automate game download / parsing.
-[ ] Elo filter?
-[ ] Once a random shard is selected, stick with it
+- [ ] Add a timer? Would need to be optional to not stress out players.
+- [ ] Maybe show all moves up until the end; does that help?
+- [ ] Theme; it's pretty boring looking now.
+- [ ] Automate game download / parsing.
+- [ ] Elo filter?
+- [ ] Once a random shard is selected, stick with it
